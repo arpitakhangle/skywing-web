@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Booking Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      padding: 20px;
+    }
+    .container {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+    h2 {
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px;
+      background-color: #4CAF50;
+      border: none;
+      color: white;
+      width: 100%;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Book Your flight </h2>
+    <form action="#" method="POST">
+      <label for="from">From:</label>
+      <input type="text" id="from" name="from" placeholder="City or Airport" required>
+
+      <label for="to">To:</label>
+      <input type="text" id="to" name="to" placeholder="City or Airport" required>
+
+      <label for="departure">Departure Date:</label>
+      <input type="date" id="departure" name="departure" required>
+
+      <label for="return">Return Date:</label>
+      <input type="date" id="return" name="return">
+
+      <label for="passengers">Passengers:</label>
+      <input type="number" id="passengers" name="passengers" min="1" max="10" required>
+
+      <label for="class">Class:</label>
+      <select id="class" name="class">
+        <option value="economy">Economy</option>
+        <option value="business">Business</option>
+        <option value="first">First Class</option>
+      </select>
+
+      <button type="submit"> SUMBIT</button>
+  </div>
+</body>
+</html>
